@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile — LearnPath</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <nav>
+    <a href="/" class="nav-logo"><span class="dot"></span> LearnPath</a>
+    <ul class="nav-links">
+      <li><a href="/courses">Courses</a></li>
+      <li><a href="/recommendations">For You</a></li>
+      <li><a href="/profile" class="active">Profile</a></li>
+      <li><a href="/login" class="btn-nav" id="logout-btn">Logout</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <header class="page-header">
+      <h1>Your <span>Profile</span></h1>
+      <p>Manage your account details and track your learning journey.</p>
+    </header>
+
+    <section aria-label="User profile" class="profile-grid">
+
+      <!-- Sidebar card -->
+      <aside>
+        <div class="profile-card">
+          <div class="avatar" id="avatar-initials">?</div>
+          <div class="profile-name" id="profile-username">—</div>
+          <div class="profile-major" id="profile-major">—</div>
+
+          <div class="profile-meta">
+            <div class="profile-meta-item">
+              <label>Email</label>
+              <span id="profile-email">—</span>
+            </div>
+            <div class="profile-meta-item">
+              <label>Phone</label>
+              <span id="profile-phone">—</span>
+            </div>
+            <div class="profile-meta-item">
+              <label>Age</label>
+              <span id="profile-age">—</span>
+            </div>
+          </div>
+
+          <button class="btn-edit" onclick="alert('Edit profile coming soon!')">✏️ Edit Profile</button>
+        </div>
+      </aside>
+
+      <!-- Details panel -->
+      <div class="profile-details">
+
+        <article class="detail-card">
+          <h2>Skills</h2>
+          <ul class="skills-list" id="skills-list">
+            <li>Loading…</li>
+          </ul>
+        </article>
+
+        <article class="detail-card">
+          <h2>Quick Links</h2>
+          <ul class="skills-list">
+            <li><a href="/courses" style="color:inherit;text-decoration:none;">📚 Browse All Courses</a></li>
+            <li><a href="/recommendations" style="color:inherit;text-decoration:none;">✨ View Recommendations</a></li>
+          </ul>
+        </article>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 LearnPath. All rights reserved.</p>
+  </footer>
+
+ <script src="../static/profile.js"></script>
+
+</body>
+</html>

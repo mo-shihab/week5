@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recommendations — LearnPath</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <nav>
+    <a href="/" class="nav-logo"><span class="dot"></span> LearnPath</a>
+    <ul class="nav-links">
+      <li><a href="/courses">Courses</a></li>
+      <li><a href="/recommendations" class="active">For You</a></li>
+      <li><a href="/profile">Profile</a></li>
+      <li><a href="/login" class="btn-nav">Logout</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <header class="page-header">
+      <h1>Recommended <span>for You</span></h1>
+      <p>Personalized picks based on your skills and interests.</p>
+    </header>
+
+    <section aria-label="Recommended courses">
+      <div class="rec-grid" id="rec-grid">
+        <p style="color:var(--muted);font-size:14px;">Loading recommendations…</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 LearnPath. All rights reserved.</p>
+  </footer>
+
+<script src="../static/recommendations.js"></script>
+
+</body>
+</html>

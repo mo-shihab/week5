@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Details — LearnPath</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='courses.css') }}">
+</head>
+<body>
+
+  <nav>
+    <a href="/" class="nav-logo"><span class="dot"></span> LearnPath</a>
+    <ul class="nav-links">
+      <li><a href="/courses">Courses</a></li>
+      <li><a href="/recommendations">For You</a></li>
+      <li><a href="/profile">Profile</a></li>
+      <li><a href="/login" class="btn-nav">Logout</a></li>
+    </ul>
+  </nav>
+
+  <div class="back-bar">
+    <a href="/courses" class="back-link">← Back to Courses</a>
+  </div>
+
+  <header class="course-hero" id="course-hero">
+    <span class="hero-badge" id="hero-badge">—</span>
+    <h1 id="course-title">Loading…</h1>
+    <p class="subtitle" id="course-desc"></p>
+
+    <div class="meta-row">
+      <div class="meta-pill">
+        <span class="icon">👤</span>
+        <div>
+          <div class="label">Instructor</div>
+          <div class="value" id="meta-instructor">—</div>
+        </div>
+      </div>
+      <div class="meta-pill">
+        <span class="icon">📶</span>
+        <div>
+          <div class="label">Skill Requirements</div>
+          <div class="value" id="meta-skills">—</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="course-content">
+
+    <section class="content-section" aria-labelledby="about-heading">
+      <h2 id="about-heading">About This Course</h2>
+      <p id="about-text"></p>
+    </section>
+
+    <section class="content-section" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Skill Requirements</h2>
+      <div class="skill-tags" id="skill-tags"></div>
+    </section>
+
+    <section class="enroll-section" aria-label="Enrollment">
+      <div class="enroll-text">
+        <h3>Ready to start?</h3>
+        <p>Join thousands of learners already enrolled.</p>
+      </div>
+      <button class="btn-enroll" id="enroll-btn">Enroll Now</button>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 LearnPath. All rights reserved.</p>
+  </footer>
+
+  <script src="../static/cource.js"></script>
+
+</body>
+</html>

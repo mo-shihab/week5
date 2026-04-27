@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browse Courses — LearnPath</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='courses.css') }}">
+</head>
+<body>
+
+  <nav>
+    <a href="/" class="nav-logo"><span class="dot"></span> LearnPath</a>
+    <ul class="nav-links">
+      <li><a href="/courses" class="active">Courses</a></li>
+      <li><a href="/recommendations">For You</a></li>
+      <li><a href="/profile">Profile</a></li>
+      <li><a href="/login" class="btn-nav">Logout</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <section aria-label="Course search and filters">
+      <div class="search-bar">
+        <input type="text" id="search-input" placeholder="Search courses…" aria-label="Search courses">
+        <select class="filter-select" id="filter-level" aria-label="Filter by level">
+          <option value="">All Levels</option>
+          <option value="Beginner">Beginner</option>
+          <option value="Intermediate">Intermediate</option>
+          <option value="Advanced">Advanced</option>
+        </select>
+        <select class="filter-select" id="filter-topic" aria-label="Filter by topic">
+          <option value="">All Topics</option>
+          <option value="Web">Web Dev</option>
+          <option value="Python">Python</option>
+          <option value="Data">Data</option>
+        </select>
+      </div>
+    </section>
+
+    <section aria-label="Course listings">
+      <h2 class="section-title">All <span>Courses</span></h2>
+      <div class="courses-grid" id="courses-grid">
+        <!-- Populated by JS -->
+        <p style="color:var(--muted); font-size:14px;">Loading courses…</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 LearnPath. All rights reserved.</p>
+  </footer>
+
+  <script src="../static/cource.js"></script>
+
+</body>
+</html>
